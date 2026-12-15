@@ -9,7 +9,7 @@
 走**腾讯官方 QQ 机器人**通道（`api.bot.qq.com`，扫码绑定），**不需要公网 IP、不需要反向代理、
 中间也没有第三方协议客户端**。绑定一次，之后一直有效。
 
-**能在当前的 DSH 桌面端上跑** —— 针对 DSH `0.2.0-rc.2` 开发和实测。
+**能在当前的 DSH 桌面端上跑** —— 针对 DSH `0.3.0-rc.2` 开发和实测。
 
 这是 [dsh-wechat-plugin](https://github.com/xcisxc29/dsh-wechat) 的 QQ 版本，功能与它对齐；
 有几处**有意不同**，因为 QQ 协议本来就不需要微信那套机器（见
@@ -48,7 +48,7 @@
 
 | | |
 |---|---|
-| DSH 桌面端 | `@deepseek-ai/dsh-desktop` `0.2.0-rc.2` 或更高 |
+| DSH 桌面端 | `@deepseek-ai/dsh-desktop` `0.3.0-rc.2` 或更高 |
 | 手机 | 能装手机 QQ，用来扫一次二维码 |
 | QQ 机器人 | **不需要事先注册**。机器人应用是那次扫码当场创建的，不必提前准备 AppID/AppSecret |
 | 腾讯的规则 | **未认证**的机器人仅管理员可用——也就是只有你自己能用，这正是「私人遥控器」要的 |
@@ -73,7 +73,7 @@ dsh plugin --profile desktop add dsh-qq-plugin
 dsh-qq-plugin
 ```
 
-需要指定版本就写 `dsh-qq-plugin@1.0.5`。
+需要指定版本就写 `dsh-qq-plugin@1.0.6`。
 </details>
 
 <details>
@@ -91,7 +91,7 @@ C:\path\to\dsh-qq
 
 ```bash
 npm pack
-# → dsh-qq-plugin-1.0.5.tgz
+# → dsh-qq-plugin-1.0.6.tgz
 ```
 
 把那个 `.tgz` 的绝对路径粘进 **添加插件**。

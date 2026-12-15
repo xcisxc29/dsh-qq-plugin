@@ -10,7 +10,7 @@ It goes through **Tencent's official QQ bot platform** (`api.bot.qq.com`, bound 
 code), so there is **no public IP to expose, no reverse proxy, and no third-party protocol client**
 in the middle. Bind once, and it keeps working.
 
-**Runs on the current DSH desktop app** — developed and tested against DSH `0.2.0-rc.2`.
+**Runs on the current DSH desktop app** — developed and tested against DSH `0.3.0-rc.2`.
 
 This is the QQ counterpart of [dsh-wechat-plugin](https://github.com/xcisxc29/dsh-wechat). It is
 feature-aligned with it, with a few deliberate departures where the QQ protocol makes the WeChat
@@ -57,7 +57,7 @@ services — the standard desktop composition.
 
 | | |
 |---|---|
-| DSH desktop | `@deepseek-ai/dsh-desktop` `0.2.0-rc.2` or newer |
+| DSH desktop | `@deepseek-ai/dsh-desktop` `0.3.0-rc.2` or newer |
 | Phone | mobile QQ, to scan one QR code |
 | QQ bot | **nothing to register in advance.** The bot application is created by that scan; you do not need an AppID/AppSecret beforehand |
 | Tencent's rules | an **uncertified** bot is usable only by its administrator — that is, only by you, which is exactly what a personal remote control wants |
@@ -84,7 +84,7 @@ dsh plugin --profile desktop add dsh-qq-plugin
 dsh-qq-plugin
 ```
 
-Add a version if you need one: `dsh-qq-plugin@1.0.5`.
+Add a version if you need one: `dsh-qq-plugin@1.0.6`.
 </details>
 
 <details>
@@ -103,7 +103,7 @@ declares is `dsh-qq-plugin`.
 
 ```bash
 npm pack
-# → dsh-qq-plugin-1.0.5.tgz
+# → dsh-qq-plugin-1.0.6.tgz
 ```
 
 Paste the absolute path to that `.tgz` into **添加插件**.
